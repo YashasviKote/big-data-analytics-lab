@@ -1,0 +1,11 @@
+review_id,movie,review,sentiment
+1,Inception,Brilliant story and stunning visuals,Positive
+2,Titanic,A moving and unforgettable romance,Positive
+3,Avatar,"Visually amazing, loved every minute",Positive
+4,Cats,Confusing plot and poor acting,Negative
+5,Gladiator,Powerful performances and great action,Positive
+6,Tenet,Too complicated and hard to follow,Negative
+7,Interstellar,"Emotional, ambitious and beautiful",Positive
+8,Morbius,Dull script and weak characters,Negative
+9,Joker,"Dark, gripping and brilliantly acted",Positive
+10,Dragonball Evolution,Boring and a waste of time,Negative

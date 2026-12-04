@@ -1,0 +1,41 @@
+[
+    {
+        "sku": "E101",
+        "title": "Smart TV",
+        "brand": "Vision",
+        "category": "Electronics",
+        "base_price": 30000,
+        "inventory_count": 10,
+        "attributes": {
+            "warranty_period_months": 24,
+            "voltage": 220,
+            "screen_size_inches": 43
+        }
+    },
+    {
+        "sku": "A101",
+        "title": "Cotton T-Shirt",
+        "brand": "WearWell",
+        "category": "Apparel",
+        "base_price": 799,
+        "inventory_count": 50,
+        "attributes": {
+            "size": "M",
+            "colour": "Blue",
+            "fabric": "Cotton"
+        }
+    },
+    {
+        "sku": "G101",
+        "title": "Fresh Apples",
+        "brand": "FarmFresh",
+        "category": "Fresh Groceries",
+        "base_price": 180,
+        "inventory_count": 100,
+        "attributes": {
+            "weight_kg": 1,
+            "origin": "Kashmir",
+            "storage": "Refrigerated"
+        }
+    }
+]

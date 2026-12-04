@@ -1,0 +1,8 @@
+transaction_id,transaction_date,region,product_category,item_id,quantity,price
+T101,2026-01-10,South,Electronics,101,2,25000
+T102,2026-01-12,North,Clothing,102,3,1500
+T103,2026-02-05,South,Electronics,103,1,55000
+T104,2026-02-15,East,Footwear,104,2,3000
+T105,2026-03-10,West,Electronics,105,1,40000
+T106,2026-03-20,North,Clothing,106,4,2000
+T107,2026-03-25,South,Footwear,107,2,5000

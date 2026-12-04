@@ -1,0 +1,55 @@
+[
+    {
+        "student_id": 1001,
+        "name": "Ananya Rao",
+        "department": "CSE",
+        "semester": 5,
+        "email": "ananya.rao@biet.edu",
+        "cgpa": 9.12,
+        "skills": [
+            "Python",
+            "Hadoop",
+            "MongoDB"
+        ]
+    },
+    {
+        "student_id": 1002,
+        "name": "Rahul Sharma",
+        "department": "ECE",
+        "semester": 3,
+        "email": "rahul.sharma@biet.edu",
+        "cgpa": 8.45
+    },
+    {
+        "student_id": 1003,
+        "name": "Meera Nair",
+        "department": "CSE",
+        "semester": 7,
+        "email": "meera.nair@biet.edu",
+        "cgpa": 8.9
+    },
+    {
+        "student_id": 1004,
+        "name": "Arjun Patel",
+        "department": "ISE",
+        "semester": 5,
+        "email": "arjun.patel@biet.edu",
+        "cgpa": 7.85
+    },
+    {
+        "student_id": 1005,
+        "name": "Sneha Iyer",
+        "department": "ECE",
+        "semester": 5,
+        "email": "sneha.iyer@biet.edu",
+        "cgpa": 8.2
+    },
+    {
+        "student_id": 1006,
+        "name": "Kiran Reddy",
+        "department": "ME",
+        "semester": 7,
+        "email": "kiran.reddy@biet.edu",
+        "cgpa": 7.6
+    }
+]

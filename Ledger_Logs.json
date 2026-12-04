@@ -1,0 +1,10 @@
+[
+    {
+        "transaction_id": "TXN1001",
+        "from_portfolio": "P1001",
+        "to_portfolio": "P1002",
+        "amount": 5000,
+        "status": "COMPLETED",
+        "timestamp": "2026-11-02T16:52:38.916350"
+    }
+]

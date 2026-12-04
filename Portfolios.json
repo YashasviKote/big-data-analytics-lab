@@ -1,0 +1,27 @@
+[
+    {
+        "portfolio_id": "P1001",
+        "client_name": "Client A",
+        "cash_balance": 45000,
+        "holdings": [
+            {
+                "asset_type": "stock",
+                "ticker": "ABC",
+                "quantity": 10
+            }
+        ]
+    },
+    {
+        "portfolio_id": "P1002",
+        "client_name": "Client B",
+        "cash_balance": 25000,
+        "holdings": [
+            {
+                "asset_type": "bond",
+                "issuer": "XYZ",
+                "maturity_date": "2029-12-31",
+                "face_value": 10000
+            }
+        ]
+    }
+]
